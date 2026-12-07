@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 NAME = "Steven Kelm"
 ADDRESS = ["c/o MDC#1964", "Welserstraße 3", "87463 Dietmannsried"]
 EMAIL = "Kelmsteven8@gmail.com"
-UPDATED = {"de": "29. November 2026", "en": "29 November 2026"}
+UPDATED = {"de": "7. Dezember 2026", "en": "7 December 2026"}
 
 PAGES = {
     "home": {"de": "index.html", "en": "en/index.html"},
@@ -77,39 +77,39 @@ def contact_block(lang):
 
 HOME = {
     "de": dict(
-        title="Horde Heist – Klau Dörfer. Bau dein Reich.",
-        desc="Als dunkler Lord Grimmel führst du eine Goblin-Horde auf Raubzug, klaust Vieh, Vorräte und ganze Gebäude und baust daraus dein Reich.",
-        tag="Klau Dörfer. Bau dein Reich.",
-        lead="Als dunkler Lord Grimmel führst du hundert Goblins mit einem Daumen durch die Nacht: Kühe, Vorräte, ganze Häuser – alles muss mit. Und vor dem Morgengrauen musst du zurück sein.",
-        soon="Bald im App Store", soon_small="Für iPhone und iPad",
-        shots_title="Ein Blick in die Nacht", shots=["01_raid3.jpg", "02_siege1.jpg", "03_rival2.jpg"],
-        alts=["Die Goblin-Horde reißt ein Haus aus dem Boden", "Hundert Goblins folgen Lord Grimmel", "Angriff auf die Festung eines Rivalen"],
+        title="Horde Heist: Diebesgilde – Klau Gold. Bau deine Gilde.",
+        desc="Idle-Spiel mit Live-Raubzügen: Gründe als dunkler Lord Grimmel eine Goblin-Diebesgilde, plündere nachts ganze Dörfer, sammle 12 Meisterdiebe und verdiene Gold auch im Schlaf.",
+        tag="Klau Gold. Bau deine Gilde.",
+        lead="Warum Burgen stürmen, wenn man sie einfach leerräumen kann? Gründe als dunkler Lord Grimmel die gerissenste Goblin-Diebesgilde des Landes: Deine Bande scheffelt rund um die Uhr Gold – und nachts führst du sie persönlich auf Live-Raubzüge durch ganze Dörfer.",
+        soon="Bald im App Store", soon_small="Für iPhone, iPad & bald Android",
+        shots_title="Ein Blick ins Versteck & in die Nacht", shots=["01_guild_de.jpg", "02_village_de.jpg", "03_heroes_de.jpg"],
+        alts=["Die Goblin-Diebesgilde mit Schatzkiste und geklauten Gebäuden", "Nächtlicher Live-Raubzug durch ein Dorf mit Kühen und Wachen", "Sammle und verbessere 12 einzigartige Meisterdiebe"],
         feat_title="Was dich erwartet",
-        features=[("raid", "Klauen statt kämpfen", "Steuere Grimmel durchs Dorf, die Horde schnappt sich alles, was nicht festgenagelt ist."),
-                  ("horde", "Hundert Goblins, ein Daumen", "Ein Tropfen aus Goblins folgt dir überallhin. Eng durch Gassen, weit über Felder."),
-                  ("ogre", "Oger, Schützen, Krähen", "Truppen reißen Mauern ein, holen Türme vom Himmel und fliegen über Wälle."),
-                  ("defense", "Dein dunkles Reich", "Geklaute Gebäude, Mauern, Türme und Fallen – deine Festung muss Belagerungen standhalten."),
-                  ("rivals", "Echte Rivalen", "Plündere die Festungen anderer Spieler und verteidige deine eigene."),
-                  ("trophy", "Ligen und Trophäen", "Sammle Sterne, steig von Bronze bis zur Liga des Dunklen Königs auf.")],
+        features=[("building", "Klauen statt Bauen", "Bäckerei, Taverne, Schmiede, Bank und Königsburg: Neue Betriebe gibt es nur durch Raubzüge – direkt vom Himmel in dein Versteck."),
+                  ("raid", "Live-Raubzüge bei Nacht", "Steuere deine Goblin-Bande durch Dörfer, die jedes Mal neu entstehen. Schnapp dir Kühe, Fässer und Truhen vor Sonnenaufgang!"),
+                  ("goblin", "12 Meisterdiebe sammeln", "Von Finger-Fritz über Spitzel-Paula bis zum legendären Schattenkönig – jeder Meisterdieb stärkt deine Gilde dauerhaft."),
+                  ("torch", "Fahndung & Spitzel", "Fang schleichende Spitzel und seltene Gold-Spitzel ab, bevor die Stadtwache eine Razzia startet."),
+                  ("coin", "Gold auch im Schlaf", "Deine Diebe arbeiten weiter, wenn die App zu ist. Bau den Tresor aus und schalte im Ruhm-Shop dauerhafte Prestige-Boni frei."),
+                  ("trophy", "Album, Aufträge & Pass", "Fülle 4 Schatz-Sätze im Beute-Album, hol dir Tages- und Sternen-Truhen und spiele 28-Tage-Saisons im Beutezug-Pass.")],
         fair_title="Fair gespielt",
-        fair="Alles im Spiel kannst du auch gratis erspielen. Werbung schaust du nur freiwillig, wenn du eine Belohnung willst. Kein Chat, keine echten Namen, keine E-Mail nötig."),
+        fair="Alles im Spiel kannst du auch gratis erspielen – den legendären Schattenkönig gibt es sogar ausschließlich durch gute Raubzüge. Werbung ist zu 100 % freiwillig, Truhen-Chancen stehen vor jedem Kauf klar im Spiel. Kein Chat, keine echten Namen, keine E-Mail nötig."),
     "en": dict(
-        title="Horde Heist – Steal villages. Build a realm.",
-        desc="As the dark lord Grimmel you lead a goblin horde on raids, steal cattle, supplies and whole buildings, and build your own realm from the loot.",
-        tag="Steal villages. Build a realm.",
-        lead="As the dark lord Grimmel you steer a hundred goblins with one thumb through the night: cows, supplies, whole houses – everything comes along. Just be home before dawn.",
-        soon="Coming soon to the App Store", soon_small="For iPhone and iPad",
-        shots_title="A glimpse into the night", shots=["01_raid3_en.jpg", "02_siege1_en.jpg", "03_rival2_en.jpg"],
-        alts=["The goblin horde tears a house out of the ground", "A hundred goblins follow Lord Grimmel", "Raiding a rival's fortress"],
+        title="Horde Heist: Thieves' Guild – Steal gold. Build your guild.",
+        desc="Idle game meets live raids: as dark lord Grimmel, build a goblin thieves' guild, raid procedurally generated villages by night, collect 12 master thieves and earn gold while you sleep.",
+        tag="Steal gold. Build your guild.",
+        lead="Why storm castles when you can simply empty them? Found the sneakiest goblin thieves' guild in the land: your gang earns gold around the clock – and at night you lead them yourself on live raids through entire villages.",
+        soon="Coming soon to the App Store", soon_small="For iPhone, iPad & Android soon",
+        shots_title="A glimpse into the hideout & night raids", shots=["01_guild_en.jpg", "02_village_en.jpg", "03_heroes_en.jpg"],
+        alts=["The goblin thieves' guild hideout with stolen buildings and treasure chest", "Night-time live raid through a village with cows and guards", "Collect and upgrade 12 unique master thieves"],
         feat_title="What awaits you",
-        features=[("raid", "Steal, don't fight", "Steer Grimmel through the village; the horde grabs everything that isn't nailed down."),
-                  ("horde", "A hundred goblins, one thumb", "A droplet of goblins follows you everywhere. Tight through alleys, wide across fields."),
-                  ("ogre", "Ogres, archers, crows", "Troops tear down walls, bring towers down and fly over ramparts."),
-                  ("defense", "Your dark realm", "Stolen buildings, walls, towers and traps – your fortress has to survive sieges."),
-                  ("rivals", "Real rivals", "Raid other players' fortresses and defend your own."),
-                  ("trophy", "Leagues and trophies", "Earn stars and climb from Bronze to the Dark King League.")],
+        features=[("building", "Steal, don't build", "Bakery, tavern, forge, bank and royal castle: new businesses are stolen on raids and drop straight into your hideout."),
+                  ("raid", "Live night raids", "Lead your goblin gang through villages generated fresh every run. Grab cows, kegs and chests before sunrise!"),
+                  ("goblin", "Collect 12 Master Thieves", "From Finger Fritz and Spy Paula to the legendary Shadow King – every master thief boosts your guild permanently."),
+                  ("torch", "Heat & sneaky spies", "Catch sneaking spies and rare golden spies before the city watch raids your treasury."),
+                  ("coin", "Gold while you sleep", "Your thieves keep stealing offline. Upgrade your vault and unlock permanent prestige perks in the Fame Shop."),
+                  ("trophy", "Album, Tasks & Pass", "Complete 4 treasure sets in the Loot Album, crack Star & Daily Chests and progress through 28-day Loot Pass seasons.")],
         fair_title="Played fair",
-        fair="Everything in the game can be earned for free. You only watch ads when you want a reward. No chat, no real names, no email needed."),
+        fair="Everything in the game can be earned for free – the legendary Shadow King is only unlocked through skilled raids. Ads are 100% optional, and chest odds are always shown before purchase. No chat, no real names, no email needed."),
 }
 
 
@@ -147,32 +147,32 @@ def home(lang):
 
 PRIVACY = {
     "de": [
-        ("1. Kurz gesagt", "Horde Heist funktioniert ohne E-Mail, ohne echten Namen und ohne Registrierung. Wir speichern nur, was das Spiel braucht, auf Servern in der EU (Frankfurt). Werbung schaust du nur freiwillig, personalisiert wird sie nur mit deiner Einwilligung. Es gibt keinen Chat und keine Analyse-Tools."),
-        ("2. Spielkonto und Spielstand", "Beim ersten Start legt die App ein anonymes Gast-Konto mit einer zufälligen Kennung an. Damit speichern wir deinen Spielstand, deine Festung (damit andere Spieler sie angreifen können), Trophäen, Kampfberichte und Liga-Ergebnisse. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung des Spiels). Dienstleister: Supabase Inc., Server in der EU (Frankfurt), mit Auftragsverarbeitungsvertrag nach Art. 28 DSGVO."),
-        ("3. Konto sichern mit Apple", "Wenn du in den Einstellungen „Konto sichern“ wählst, verknüpfen wir dein Gast-Konto mit einer Kennung von „Mit Apple anmelden“. So kannst du deinen Spielstand auf ein neues Gerät mitnehmen. Name und E-Mail-Adresse fragen wir dabei nicht ab."),
-        ("4. Lord-Name, Melden und Blockieren", "Den Lord-Namen, den du selbst wählst, sehen andere Spieler. Namen werden automatisch gefiltert; andere Spieler können Namen melden oder dich blockieren. Meldungen speichern wir, um Missbrauch prüfen zu können. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO (Schutz der Spieler vor beleidigenden Inhalten)."),
-        ("5. Faires Spiel", "Damit niemand schummelt, prüft der Server Kämpfe und Festungen auf Plausibilität (zum Beispiel Dauer eines Kampfs, erlaubte Anzahl an Türmen) und vermerkt auffällige Fälle. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (faires Spiel für alle)."),
-        ("6. Käufe", "Zahlungen wickelt Apple ab; wir erhalten keine Zahlungsdaten. Damit nur echte Käufe gutgeschrieben werden, prüfen wir jeden Kauf bei Apple und speichern Transaktions-ID, Produkt und Zeitpunkt. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO."),
-        ("7. Freiwillige Werbung (Google AdMob)", "Du kannst freiwillig kurze Werbeclips ansehen und bekommst dafür eine Belohnung im Spiel. Dafür nutzen wir Google AdMob (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Bevor Werbung geladen wird, fragt dich Googles Einwilligungs-Fenster, ob Werbung personalisiert werden darf (Art. 6 Abs. 1 lit. a DSGVO, § 25 TDDDG). Auf dem iPhone fragt zusätzlich Apple, ob die Werbe-ID (IDFA) genutzt werden darf. Sagst du nein, zeigt Google nur nicht personalisierte Werbung. Deine Wahl kannst du jederzeit im Spiel ändern: Einstellungen → Konto &amp; Daten → „Werbe-Einwilligung“.<br><br>Google verarbeitet dabei unter anderem die Werbe-ID (nur mit Erlaubnis), die ungefähre Lage aus der IP-Adresse, Interaktionen mit der Werbung sowie Absturz- und Leistungsdaten. Google kann Daten in die USA übermitteln, gestützt auf das EU-US Data Privacy Framework. Mehr: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a> und <a href=\"https://policies.google.com/technologies/partner-sites\">So nutzt Google Daten aus Apps seiner Partner</a>."),
-        ("8. Auf deinem Gerät", "Einstellungen wie Musik, Haptik, Händigkeit und Sprache speichern wir nur auf deinem Gerät. Den Anmelde-Schlüssel für dein Konto speichern wir im Schlüsselbund des Geräts."),
-        ("9. Speicherdauer und Löschen", "Spieldaten speichern wir, solange dein Konto besteht. Unter Einstellungen → Konto &amp; Daten → „Konto löschen“ löschst du dein Konto samt Spielstand, Festung und Namen sofort. Kaufbelege bewahren wir nur so lange auf, wie es gesetzlich nötig ist; danach sind sie keinem Konto mehr zugeordnet."),
-        ("10. Deine Rechte", "Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Eine Einwilligung kannst du jederzeit für die Zukunft widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA). Schreib uns einfach an <a href=\"mailto:%s\">%s</a>." % (EMAIL, EMAIL)),
-        ("11. Kinder", "Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 16 Jahren über das hinaus, was für das Spiel nötig ist. Personalisierte Werbung setzt eine Einwilligung voraus."),
-        ("12. Änderungen", "Ändert sich das Spiel, passen wir diese Erklärung an. Es gilt die hier veröffentlichte Fassung."),
+        ("1. Kurz gesagt", "Horde Heist funktioniert ohne E-Mail-Adresse, ohne echten Namen und ohne Registrierung. Wir speichern deinen Spielstand auf Servern in der EU (Frankfurt). Werbung schaust du ausschließlich freiwillig, und personalisierte Werbung wird nur nach deiner ausdrücklichen Einwilligung geladen. Es gibt keinen Chat."),
+        ("2. Spielkonto und Cloud-Speicher", "Beim ersten Start legt die App ein anonymes Gast-Konto mit einer zufälligen Kennung (UUID) an. Darüber sichern wir deinen Spielstand der Diebesgilde (Gold, geklaute Betriebe, Meisterdiebe, Beute-Album, Ruhm, Pass-Fortschritt und Edelsteine) in der Cloud, damit dein Fortschritt geschützt bleibt. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung des Spiels). Dienstleister: Supabase Inc., Serverstandort EU (Frankfurt am Main), auf Grundlage eines Auftragsverarbeitungsvertrags nach Art. 28 DSGVO."),
+        ("3. Konto sichern (Sign in with Apple / Gerätewechsel)", "Wenn du unter Einstellungen → „Konto“ die Sicherung aktivierst, verknüpfen wir dein anonymes Gast-Konto mit einer verschlüsselten Kennung deines Apple-Kontos (Sign in with Apple). Name und E-Mail-Adresse fragen wir dabei nicht ab. So kannst du deine Gilde jederzeit auf ein neues Gerät übernehmen. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO."),
+        ("4. Anonyme Spiel-Statistiken und Live-Events", "Um Balance, Einstieg und Stabilität zu verbessern, übermittelt die App rein anonyme Ereigniszähler (z. B. Spieltag seit Installation, abgeschlossener Tutorial-Schritt, Raubzug-Art, freiwillig gesehene Werbung, Kauf eines Pakets) an unseren eigenen EU-Server (Supabase). Es werden keine Drittanbieter-Analyse-SDKs eingesetzt und keine Klarnamen oder Kontaktinfos gespeichert. Außerdem ruft die App beim Start aktuelle Event-Daten (z. B. Wochenend-Beutezüge) vom Server ab. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an Betrieb und Verbesserung des Spiels)."),
+        ("5. In-App-Käufe und Belegprüfung", "Zahlungen werden vollständig über den Apple App Store bzw. Google Play abgewickelt; wir erhalten zu keinem Zeitpunkt Zahlungs- oder Bankdaten. Um echte Käufe zuverlässig gutzuschreiben und Betrug zu verhindern, prüfen wir den Kaufbeleg serverseitig beim jeweiligen Store und speichern Transaktions-ID, Produkt-ID und Zeitpunkt. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO."),
+        ("6. Freiwillige Werbung (Google AdMob) &amp; iOS App Tracking Transparency (ATT)", "Du kannst freiwillig kurze Werbeclips ansehen, um im Spiel eine Belohnung zu erhalten (z. B. Goldrausch, doppelte Offline- oder Raubzug-Beute, Gratis-Truhe oder Fahndung abbauen). Dafür nutzen wir Google AdMob (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).<br><br>Bevor Werbung geladen wird, fragt dich im EWR/UK Googles Einwilligungs-Dialog (UMP), ob Werbung personalisiert werden darf (Art. 6 Abs. 1 lit. a DSGVO, § 25 TDDDG). Auf iPhone und iPad fragt zusätzlich der offizielle Apple-ATT-Dialog, ob die Werbe-ID (IDFA) genutzt werden darf. Lehnst du ab, zeigt Google nur nicht personalisierte Werbung – du bekommst trotzdem jede Belohnung. Deine Einwilligung kannst du jederzeit ändern unter Einstellungen (Zahnrad) → „Werbung“ sowie in den iOS-/Android-Systemeinstellungen.<br><br>Google verarbeitet dabei unter anderem die Werbe-ID (nur mit Erlaubnis), eine ungefähre Standortangabe aus der IP-Adresse, Werbe-Interaktionen sowie Absturz- und Leistungsdaten des Werbe-SDKs. Eine Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework. Weitere Infos: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a> und <a href=\"https://policies.google.com/technologies/partner-sites\">So nutzt Google Daten aus Apps seiner Partner</a>."),
+        ("7. Lokale Daten und Push-Erinnerungen", "Einstellungen wie Musik, Soundeffekte, Vibration und Sprache sowie eine lokale Kopie deines Spielstands bleiben auf deinem Gerät. Der Anmelde-Schlüssel für dein Konto liegt sicher im Schlüsselbund des Geräts. Wenn du Erinnerungen erlaubst (z. B. „Tresor voll“ oder „Gratis-Truhe bereit“), werden diese ausschließlich lokal auf deinem Gerät geplant – es werden keine Push-Token an Server übertragen. Du kannst Erinnerungen jederzeit in den Spiel- oder Geräteeinstellungen deaktivieren."),
+        ("8. Zufallsbelohnungen (Truhen)", "Für optionale Truhen gegen Edelsteine werden alle Gewinnchancen transparent vor jedem Kauf im Spiel angezeigt. In Ländern mit gesetzlichem Verbot bezahlter Zufallsbelohnungen (derzeit z. B. Belgien) sind bezahlte Zufalls-Truhen automatisch deaktiviert."),
+        ("9. Speicherdauer und Konto löschen", "Wir speichern deine Spieldaten, solange dein Konto besteht. Du kannst dein Online-Konto samt Cloud-Spielstand jederzeit direkt in der App sofort und endgültig löschen unter: <strong>Einstellungen (Zahnrad) → Konto → „Löschen“</strong>. Alternativ kannst du die Löschung jederzeit formlos per E-Mail an <a href=\"mailto:%s\">%s</a> anfordern. Gesetzlich aufzubewahrende Kaufbelege werden nach Kontolöschung nicht mehr deinem Konto zugeordnet." % (EMAIL, EMAIL)),
+        ("10. Deine Rechte", "Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Zudem hast du ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde, z. B. beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA). Kontakt: <a href=\"mailto:%s\">%s</a>." % (EMAIL, EMAIL)),
+        ("11. Kinder", "Das Spiel richtet sich nicht gezielt an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 16 Jahren über das für den Spielbetrieb Nötige hinaus. Personalisierte Werbung erfolgt nur nach Einwilligung."),
+        ("12. Änderungen", "Wenn sich Funktionen oder rechtliche Vorgaben ändern, aktualisieren wir diese Datenschutzerklärung. Es gilt stets die hier veröffentlichte Fassung."),
     ],
     "en": [
-        ("1. In short", "Horde Heist works without an email address, without your real name and without registration. We only store what the game needs, on servers in the EU (Frankfurt). Ads are always optional and only personalised with your consent. There is no chat and there are no analytics tools."),
-        ("2. Game account and progress", "On first launch the app creates an anonymous guest account with a random ID. With it we store your progress, your fortress (so other players can raid it), trophies, battle reports and league results. Legal basis: Art. 6(1)(b) GDPR (providing the game). Processor: Supabase Inc., servers in the EU (Frankfurt), under a data processing agreement according to Art. 28 GDPR."),
-        ("3. Secure your account with Apple", "If you choose “Secure account” in the settings, we link your guest account to a “Sign in with Apple” identifier so you can move your progress to a new device. We never request your name or email address."),
-        ("4. Lord name, reporting and blocking", "The lord name you choose is visible to other players. Names are filtered automatically; other players can report names or block you. We store reports to review abuse. Legal basis: Art. 6(1)(b) and (f) GDPR (protecting players from offensive content)."),
-        ("5. Fair play", "To keep the game fair, the server checks battles and fortresses for plausibility (for example the length of a battle or the allowed number of towers) and notes suspicious cases. Legal basis: Art. 6(1)(f) GDPR (fair play for everyone)."),
-        ("6. Purchases", "Payments are processed by Apple; we never receive payment details. To credit only genuine purchases we verify each one with Apple and store the transaction ID, product and time. Legal basis: Art. 6(1)(b) GDPR."),
-        ("7. Optional rewarded ads (Google AdMob)", "You can choose to watch short ads for an in-game reward. These are provided by Google AdMob (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). Before any ad is loaded, Google's consent form asks whether ads may be personalised (Art. 6(1)(a) GDPR). On iPhone, Apple also asks whether the advertising identifier (IDFA) may be used. Without consent, only non-personalised ads are shown. You can change your choice at any time in the game: Settings → Account &amp; data → “Ad consent”.<br><br>Google processes, among other things, the advertising identifier (only with permission), approximate location derived from the IP address, ad interactions, and crash and performance data. Google may transfer data to the US under the EU-US Data Privacy Framework. More: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a> and <a href=\"https://policies.google.com/technologies/partner-sites\">How Google uses information from apps that use its services</a>."),
-        ("8. On your device", "Settings such as music, haptics, handedness and language are stored on your device only. The sign-in token for your account is kept in the device keychain."),
-        ("9. Retention and deletion", "We keep game data as long as your account exists. Settings → Account &amp; data → “Delete account” deletes your account, progress, fortress and name immediately. Purchase records are kept only as long as legally required and are then no longer linked to any account."),
-        ("10. Your rights", "You have the right of access, rectification, erasure, restriction of processing, data portability and objection. You can withdraw consent at any time with effect for the future, and you may lodge a complaint with a data protection supervisory authority, for example the Bavarian Data Protection Authority (BayLDA). Just write to <a href=\"mailto:%s\">%s</a>." % (EMAIL, EMAIL)),
-        ("11. Children", "We do not knowingly collect personal data from children under 16 beyond what the game needs. Personalised ads require consent."),
-        ("12. Changes", "If the game changes, we update this policy. The version published here applies."),
+        ("1. In short", "Horde Heist works without an email address, without your real name and without registration. Your progress is backed up on servers in the EU (Frankfurt). Ads are 100% optional, and personalised ads are only loaded with your explicit consent. There is no chat."),
+        ("2. Game account and cloud save", "On first launch the app creates an anonymous guest account with a random identifier (UUID). We use it to back up your Thieves' Guild progress (gold, stolen businesses, master thieves, loot album, fame, pass progress and gems) in the cloud so your guild stays safe. Legal basis: Art. 6(1)(b) GDPR (providing the game). Processor: Supabase Inc., EU servers (Frankfurt), under a data processing agreement (Art. 28 GDPR)."),
+        ("3. Secure your account (Sign in with Apple / new device)", "If you choose “Account” → “Secure progress” in Settings, we link your anonymous guest account to an encrypted Sign in with Apple identifier so you can transfer your guild to a new device. We never request your name or email address. Legal basis: Art. 6(1)(b) GDPR."),
+        ("4. Anonymous gameplay statistics &amp; live events", "To improve game balance, onboarding and stability, the app sends strictly anonymous milestone counts (e.g. days since install, tutorial step completed, raid type, optional ad watched, pack purchased) to our own EU server (Supabase). We do not use third-party analytics SDKs and never collect real names or contact details. The app also fetches live event schedules (e.g. weekend raid events) on launch. Legal basis: Art. 6(1)(f) GDPR (legitimate interest in operating and improving the game)."),
+        ("5. In-app purchases &amp; receipt verification", "Payments are processed exclusively by the Apple App Store or Google Play; we never receive payment or banking details. To credit genuine purchases reliably and prevent fraud, we verify purchase receipts server-side and store transaction ID, product ID and timestamp. Legal basis: Art. 6(1)(b) GDPR."),
+        ("6. Optional rewarded ads (Google AdMob) &amp; iOS App Tracking Transparency (ATT)", "You may choose to watch short ads for in-game rewards (such as Gold Rush, double offline or raid loot, free chest or heat reduction). Ads are served by Google AdMob (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland).<br><br>Before any ad is loaded, Google's consent form (UMP) asks users in the EEA/UK whether ads may be personalised (Art. 6(1)(a) GDPR). On iPhone and iPad, Apple's official App Tracking Transparency (ATT) prompt also asks whether the advertising identifier (IDFA) may be used. If you decline, only non-personalised ads are shown and you still receive every reward. You can change your choice anytime under Settings (gear) → “Ads” as well as in your iOS/Android system settings.<br><br>Google may process the advertising identifier (only with permission), approximate location derived from the IP address, ad interactions, and SDK crash/performance data. Data transfers to the US rely on the EU-US Data Privacy Framework. More info: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a> and <a href=\"https://policies.google.com/technologies/partner-sites\">How Google uses information from apps that use its services</a>."),
+        ("7. Local device storage &amp; reminders", "Settings such as music, sound effects, haptics and language, plus a local copy of your save, remain on your device. Your account token is stored securely in the device keychain. If you enable reminders (e.g. “Vault full” or “Free chest ready”), they are scheduled strictly locally on your device without any remote push token. You can disable reminders anytime in the game or device settings."),
+        ("8. Random rewards (chests)", "For optional gem chests, exact drop odds are clearly displayed in-game before every purchase. In countries restricting paid random rewards (such as Belgium), paid random chests are automatically disabled."),
+        ("9. Retention and account deletion", "We keep your game data for as long as your account exists. You can permanently delete your online account and cloud save immediately at any time inside the app via <strong>Settings (gear) → Account → “Delete”</strong>. Alternatively, you may request deletion by emailing <a href=\"mailto:%s\">%s</a>. Any purchase records retained for legal compliance are unlinked from your account." % (EMAIL, EMAIL)),
+        ("10. Your rights", "You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20) and objection (Art. 21). You may withdraw consent at any time for the future and lodge a complaint with a supervisory authority, e.g. the Bavarian Data Protection Authority (BayLDA). Contact: <a href=\"mailto:%s\">%s</a>." % (EMAIL, EMAIL)),
+        ("11. Children", "The game is not directed at children under 13. We do not knowingly collect personal data from children under 16 beyond what is required to run the game. Personalised ads require consent."),
+        ("12. Changes", "We update this Privacy Policy whenever features or legal requirements change. The version published on this page applies."),
     ],
 }
 
@@ -180,7 +180,12 @@ PRIVACY = {
 def privacy(lang):
     head = {"de": ("Datenschutzerklärung", "Datenschutzerklärung – Horde Heist", "Stand", "Verantwortlich"),
             "en": ("Privacy Policy", "Privacy Policy – Horde Heist", "Last updated", "Controller")}[lang]
-    secs = "".join(f"<h2>{h}</h2><p>{p}</p>" for h, p in PRIVACY[lang])
+    secs = "".join(
+        f'<h2 id="{"loeschung" if lang == "de" else "deletion"}">{h}</h2><p>{p}</p>'
+        if h.startswith("9.")
+        else f"<h2>{h}</h2><p>{p}</p>"
+        for h, p in PRIVACY[lang]
+    )
     body = f"""  <main class="doc wrap narrow">
     <h1>{head[0]}</h1>
     <p class="meta">Horde Heist · {head[2]}: {UPDATED[lang]}</p>
@@ -192,28 +197,28 @@ def privacy(lang):
 
 
 FAQ = {
-    "de": [("Wie nehme ich meinen Spielstand auf ein neues Gerät mit?", "Auf dem alten Gerät: Einstellungen → Konto &amp; Daten → „Konto sichern“ und mit Apple anmelden. Auf dem neuen Gerät: Einstellungen → Konto &amp; Daten → „Spielstand von anderem Gerät“ und mit derselben Apple-ID anmelden."),
-           ("Ein Kauf fehlt. Was tun?", "Starte das Spiel einmal neu – offene Käufe werden beim Start automatisch nachgeliefert. Auf einem neuen Gerät hilft im Shop „Käufe wiederherstellen“. Fehlt der Kauf dann noch, schick uns die Bestellnummer aus deiner Apple-Kaufbestätigung."),
-           ("Wie lange gilt der Schurken-Pass?", "Eine Saison dauert einen Kalendermonat. Der Pass gilt bis Monatsende; danach beginnt eine neue Saison und der Pass kann neu gekauft werden. Abgeholte Belohnungen behältst du."),
-           ("Wann setzen sich Tagesaufgaben zurück?", "Täglich um Mitternacht Weltzeit (UTC), in Deutschland also um 1 Uhr, im Sommer um 2 Uhr."),
-           ("Wie ändere ich meine Werbe-Einwilligung?", "Einstellungen → Konto &amp; Daten → „Werbe-Einwilligung“. Werbung ist immer freiwillig: Du schaust sie nur, wenn du eine Belohnung willst."),
-           ("Wie lösche ich mein Konto?", "Einstellungen → Konto &amp; Daten → „Konto löschen“. Konto, Spielstand, Festung und Name werden sofort gelöscht. Das lässt sich nicht rückgängig machen."),
-           ("Jemand hat einen beleidigenden Namen oder schummelt.", "Tippe den Lord an und wähle „Melden“ oder „Blockieren“. Wir prüfen gemeldete Fälle."),
-           ("Wie stelle ich die Sprache um?", "Das Spiel folgt der Sprache deines Geräts. Ändern kannst du sie unter Einstellungen → „Sprache“.")],
-    "en": [("How do I move my progress to a new device?", "On the old device: Settings → Account &amp; data → “Secure account” and sign in with Apple. On the new device: Settings → Account &amp; data → “Progress from another device” and sign in with the same Apple ID."),
-           ("A purchase is missing.", "Restart the game – pending purchases are delivered automatically on launch. On a new device, use “Restore purchases” in the shop. If it is still missing, send us the order ID from Apple's receipt email."),
-           ("How long does the Villain Pass last?", "A season lasts one calendar month. The pass is valid until the end of the month; then a new season starts and the pass can be bought again. Rewards you collected stay yours."),
-           ("When do daily tasks reset?", "Every day at midnight UTC."),
-           ("How do I change my ad consent?", "Settings → Account &amp; data → “Ad consent”. Ads are always optional: you only watch one when you want a reward."),
-           ("How do I delete my account?", "Settings → Account &amp; data → “Delete account”. Your account, progress, fortress and name are deleted immediately. This cannot be undone."),
-           ("Someone has an offensive name or cheats.", "Tap the lord and choose “Report” or “Block”. We review reported cases."),
-           ("How do I change the language?", "The game follows your device language. You can change it under Settings → “Language”.")],
+    "de": [("Wie nehme ich meine Diebesgilde auf ein neues Gerät mit?", "Auf dem alten Gerät: Einstellungen (Zahnrad) → „Konto“ → „Fortschritt sichern“ und mit Apple anmelden. Auf dem neuen Gerät: Einstellungen → „Konto“ → „Anmelden“ und mit demselben Konto anmelden – dein Cloud-Spielstand wird geladen."),
+           ("Ein Kauf fehlt. Was tun?", "Starte das Spiel einmal neu – offene Käufe werden beim Start automatisch nachgeliefert. Auf einem neuen Gerät tippst du auf Einstellungen (Zahnrad) → „Wiederherstellen“. Fehlt der Kauf danach noch, schick uns bitte die Bestellnummer aus deiner App-Store-/Play-Store-Kaufbestätigung."),
+           ("Wie lange gilt der Beutezug-Pass?", "Eine Saison dauert 28 Tage. Der Kauf schaltet die Gold-Spur für die laufende Saison frei – bereits erreichte Stufen kannst du sofort mit einsacken! Danach startet die nächste Saison bei 0 Punkten. Alle abgeholten Belohnungen behältst du dauerhaft."),
+           ("Was behalte ich beim Weiterziehen (Prestige)?", "Beim Weiterziehen in eine neue Gegend starten Gold, Betriebe und einfache Diebe neu – dafür bekommst du dauerhaft Ruhm (+25 % Gold pro Punkt) sowie Ruhm-Punkte für den Ruhm-Shop. Deine Edelsteine, Meisterdiebe, Fähigkeiten, dein Tresor und dein Beute-Album bleiben komplett erhalten!"),
+           ("Wann setzen sich Tagesaufträge und die Video-Bonus-Leiter zurück?", "Täglich um 00:00 Uhr Weltzeit (UTC), also in Deutschland um 1 Uhr im Winter bzw. 2 Uhr im Sommer."),
+           ("Wie ändere ich meine Werbe-Einwilligung oder Erinnerungen?", "Tippe oben rechts auf das Zahnrad (Einstellungen). Dort kannst du „Werbung“ (Einwilligung), „Erinnerungen“, Musik, Soundeffekte, Vibration und die Sprache jederzeit umstellen."),
+           ("Wie lösche ich mein Konto und alle Daten?", "Einstellungen (Zahnrad) → „Konto“ → „Löschen“. Dein Online-Konto, dein Cloud-Spielstand und der lokale Spielstand auf dem Gerät werden sofort und endgültig gelöscht. Du kannst uns dafür auch jederzeit per E-Mail schreiben."),
+           ("Wie stelle ich die Sprache um?", "Das Spiel startet automatisch in der Sprache deines Geräts (Deutsch oder Englisch). Du kannst sie jederzeit unter Einstellungen (Zahnrad) → „Sprache“ umschalten.")],
+    "en": [("How do I move my Thieves' Guild to a new device?", "On your old device: Settings (gear) → “Account” → “Secure progress” and sign in with Apple. On the new device: Settings → “Account” → “Sign in” with the same account to load your cloud save."),
+           ("A purchase is missing. What should I do?", "Restart the game – pending orders are delivered automatically on launch. On a new device, open Settings (gear) → “Restore”. If it is still missing, email us the order ID from your App Store or Google Play receipt."),
+           ("How long does the Loot Pass last?", "Each season runs for 28 days. Buying the Gold Track unlocks all gold rewards for the current season – including steps you already reached! Collected rewards stay yours forever."),
+           ("What do I keep when moving on (prestige)?", "Gold, buildings and regular thieves start fresh in the new region, while you earn permanent Fame (+25% gold per point) and Fame Shop perks. Your gems, master thieves, raid skills, vault and loot album are always kept!"),
+           ("When do daily tasks and the daily video ladder reset?", "Every day at 00:00 UTC."),
+           ("How do I change my ad consent or reminders?", "Tap the gear icon (Settings) in the top right. You can change “Ads” (consent), “Reminders”, music, sound effects, haptics and language at any time."),
+           ("How do I delete my account and data?", "Open Settings (gear) → “Account” → “Delete”. Your online account, cloud save and local guild save are permanently deleted right away. You can also request deletion anytime via email."),
+           ("How do I change the language?", "The game follows your device language (English or German). You can switch anytime under Settings (gear) → “Language”.")],
 }
 
 
 def support(lang):
-    t = {"de": ("Support", "Support – Horde Heist", "Probleme, Fragen oder Ideen? Schreib uns – am schnellsten helfen wir, wenn du deinen Lord-Namen und dein Gerät (z. B. iPhone 15, iOS 18) nennst.", "E-Mail schreiben", "Häufige Fragen", "Antwort meist innerhalb von 1–2 Tagen"),
-         "en": ("Support", "Support – Horde Heist", "Problems, questions or ideas? Write to us – please include your lord name and your device (e.g. iPhone 15, iOS 18).", "Send an email", "Frequently asked questions", "We usually reply within 1–2 days")}[lang]
+    t = {"de": ("Support", "Support – Horde Heist", "Probleme, Fragen oder Ideen? Schreib uns – am schnellsten helfen wir, wenn du dein Gerät (z. B. iPhone 15, iOS 18) und kurz dein Anliegen nennst.", "E-Mail schreiben", "Häufige Fragen", "Antwort meist innerhalb von 1–2 Tagen"),
+         "en": ("Support", "Support – Horde Heist", "Problems, questions or feedback? Write to us – please include your device model (e.g. iPhone 15, iOS 18) and a short note.", "Send an email", "Frequently asked questions", "We usually reply within 1–2 days")}[lang]
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ[lang])
     body = f"""  <main class="doc wrap narrow">
     <h1>{t[0]}</h1>
