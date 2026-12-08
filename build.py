@@ -84,7 +84,7 @@ HOME = {
         desc="Idle-Spiel mit Live-Raubzügen: Gründe als dunkler Lord Grimmel eine Goblin-Diebesgilde, plündere nachts ganze Dörfer, sammle 12 Meisterdiebe und verdiene Gold auch im Schlaf.",
         tag="Klau Gold. Bau deine Gilde.",
         lead="Warum Burgen stürmen, wenn man sie einfach leerräumen kann? Gründe als dunkler Lord Grimmel die gerissenste Goblin-Diebesgilde des Landes: Deine Bande scheffelt rund um die Uhr Gold – und nachts führst du sie persönlich auf Live-Raubzüge durch ganze Dörfer.",
-        cta="Im App Store laden", cta_small="Kostenlos für iPhone &amp; iPad",
+        cta_alt="Laden im App Store", cta_img="img/appstore_de.svg",
         shots_title="Ein Blick ins Versteck & in die Nacht", shots=["01_guild_de.jpg", "02_village_de.jpg", "03_heroes_de.jpg"],
         alts=["Die Goblin-Diebesgilde mit Schatzkiste und geklauten Gebäuden", "Nächtlicher Live-Raubzug durch ein Dorf mit Kühen und Wachen", "Sammle und verbessere 12 einzigartige Meisterdiebe"],
         feat_title="Was dich erwartet",
@@ -101,7 +101,7 @@ HOME = {
         desc="Idle game meets live raids: as dark lord Grimmel, build a goblin thieves' guild, raid procedurally generated villages by night, collect 12 master thieves and earn gold while you sleep.",
         tag="Steal gold. Build your guild.",
         lead="Why storm castles when you can simply empty them? Found the sneakiest goblin thieves' guild in the land: your gang earns gold around the clock – and at night you lead them yourself on live raids through entire villages.",
-        cta="Download on the App Store", cta_small="Free for iPhone &amp; iPad",
+        cta_alt="Download on the App Store", cta_img="img/appstore_en.svg",
         shots_title="A glimpse into the hideout & night raids", shots=["01_guild_en.jpg", "02_village_en.jpg", "03_heroes_en.jpg"],
         alts=["The goblin thieves' guild hideout with stolen buildings and treasure chest", "Night-time live raid through a village with cows and guards", "Collect and upgrade 12 unique master thieves"],
         feat_title="What awaits you",
@@ -128,7 +128,7 @@ def home(lang):
         <h1>Horde Heist</h1>
         <p class="tag">{t['tag']}</p>
         <p class="lead">{t['lead']}</p>
-        <a class="badge" href="{APP_STORE_URL}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.07.08 2.16-.54 2.83-1.34"/></svg><span>{t['cta']}<small>{t['cta_small']}</small></span></a>
+        <a class="store-badge" href="{APP_STORE_URL}" target="_blank" rel="noopener"><img src="{asset(t['cta_img'], here)}" alt="{t['cta_alt']}"></a>
       </div>
       <div class="art"><img src="{asset('img/keyart.jpg', here)}" alt="Lord Grimmel"></div>
     </section>
